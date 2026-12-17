@@ -1,47 +1,68 @@
-Hi, I'm Ishwor 👋
+# Ishwor Khatiwada
 
-Full-stack Backend .NET C# developer based in  New Zealand. I mostly work on the backend in C#, ASP.NET Core, Web API,  Azure,  and SQL Server, and build the React frontend on top when a project needs it : with Entity Framework Core, Azure, Azure DevOps. I use  GitHub and GitHub Actions In every Project. 
+**L2 Support Associate | Dynamics 365 CRM & F&O | Microsoft 365 & Azure**
 
-I've got 4 years of experience building enterprise web applications, APIs, and database-driven systems  including production work on a merchant banking platform, a mutual fund management system, and a depository/securities system for regulated financial-services clients A Class Banking Institution From Nepal.
+[Visit my professional portfolio](https://ishwor12.github.io/ishwor-khatiwada/)
 
- I recently finished my Master of Applied Information Technology From Wintec in New Zealand. I hold full New Zealand working rights and I'm open to full-stack / backend roles anywhere in the country.
+## About me
 
-What I work with
-Backend: C#, ASP.NET Core, MVC,  Web API, Entity Framework Core, SQL Server
-Frontend: React, JavaScript, Tailwind
-Cloud & infra: Microsoft Azure (App Service, deployment via Kudu & GitHub Actions), Azure DevOps
+I am an IT support professional with three years of experience across service desk and field technician roles. My focus is supporting business-critical applications, investigating technical issues and helping users get back to work with minimal disruption.
 
-Practices: Generic Repository pattern, Onion Architecture , Clean Code , Service layer architecture, SOLID principles, Agile/Scrum Practices
+I have hands-on experience supporting Microsoft Dynamics 365 CRM and Finance & Operations, troubleshooting transactions, integrations and business workflows using SQL Server and application logs, and administering Microsoft 365 client tenants.
 
-Production work
+I hold a Master of Applied Information Technology from Wintec Te Pūkenga, and I am open to IT support, application support and Microsoft cloud support opportunities across New Zealand.
 
-Most of my professional work is on closed-source financial systems at InfoDevelopers Pvt. Ltd., so it isn't in a public repo  but here's what I built:
+## Technical expertise
 
-Wealth — Merchant Banking System. Client management, portfolio tracking, and compliance modules for a full-lifecycle Agile build supporting portfolio management, risk assessment, and compliance for A-level financial institutions. Seperate Interface for Public and Admin that focuses on Repository pattern, MVC, C#/.NET Core, MS SQL, Azure DevOps, Git, Store Procedure, AdminLTE, PQGRID, JQuery, Ajax, IIS Based Hosting as well as Azure Hosting.
+| Area | Technologies and capabilities |
+| --- | --- |
+| Business applications | Dynamics 365 CRM, Finance & Operations, workflows, configuration |
+| Microsoft 365 | Exchange Online, SharePoint, OneDrive, Teams, tenant and licence administration |
+| Identity and endpoints | Entra ID, Active Directory, Intune, MFA, PowerShell |
+| Databases and integrations | SQL Server, joins, subqueries, stored procedures, REST APIs, Postman, Swagger |
+| Cloud and infrastructure | Azure, Windows 10/11, Windows Server, macOS, VMware, Hyper-V, RDS |
+| Service desk and monitoring | Halo PSA, Jira Service Management, RMM, backup, patching, endpoint protection |
+| Networking | TCP/IP, DNS, DHCP, Wi-Fi, VPN, firewalls |
 
-Mutual Fund Management System —  Backend Web APIs and database layers powering post-trading-hour monitoring and investor analytics on daily NEPSE stock data, with a React frontend on top. Onion architecture, C#/.NET 8, MS SQL, Azure DevOps, Git, Swagger, Postman, Dependency Injection.
+## Professional experience
 
-Working with Agile Team From scratch So, have Hands on idea with Wireframe Creation and used for every task Created Via FIGMA. Have Clear Idea About ER Diagrams can easily work on it and Work With it. Have Worked With BA,PO and PM and have clear idea with sprint planning, resources allocation and  Documentation :  worked with BRD, Documentation (Functional/Technical) have Documented entire Project From Scratch.
+**Supermarket Assistant · New World Te Rapa**  
+Jul 2025 – Present
 
+- Support daily retail operations, stock control, pricing, merchandising and customer service.
 
-Depository Participant (DP) System. End-to-end system for managing securities, transactions, and depository operations in a regulated environment, with payment gateway integrations (eSewa, Khalti, IMEpay). Generic Repository Pattern, Web API, C#, , MS SQL Integrated Api from Nepse For daily Transactions After Hour.
+**L2 Support Engineer · Dogma Group (Microsoft Partner & MSP)**  
+May 2022 – Feb 2024
 
+- Resolved Dynamics 365 CRM and F&O configuration, invoicing, transaction and workflow issues.
+- Investigated API failures and application errors using SQL Server, Postman and logs; reproduced defects and tested fixes with developers.
+- Administered Microsoft 365 tenants, licences, users, mail flow, shared mailboxes, SharePoint permissions and OneDrive.
+- Supported Entra ID, Active Directory, Intune, MFA, PowerShell, Azure applications, Windows Server and virtual environments.
+- Used RMM tools for backup and restore checks, endpoint protection and Windows security patching.
+- Managed tickets, SLAs and L1 escalations in Halo PSA and Jira, providing remote and on-site support and maintaining technical documentation.
 
-A few things I've built (open source)
+**Junior Technician · Tulips Technologies Pvt Ltd**  
+Aug 2020 – Mar 2022
 
-MVCCORE is an ASP.NET Core MVC inventory management system covering six entities end to end. Built with a Generic Repository pattern and a separate Service layer so business logic doesn't leak into controllers, ViewModels to keep views decoupled from data models, a data seeder for repeatable local setup, and a full Purchase Order → GRN workflow modelled on how that process actually works in a warehouse.
+- Troubleshot hardware, operating systems, applications, networks, printers and Windows desktops and servers.
 
-portfolioReact is my portfolio site, built in React and Tailwind and deployed on Azure App Service. Nothing exotic here on purpose — the value was in doing the deployment properly: working through Kudu for App Service deploys, wiring up the build pipeline, and fixing the small-but-real issues (anchor scroll offsets, routing edge cases) that don't show up until something is actually live.
+## Education
 
-WEBAPI_Practice_beginner and 30daysofLearningArchitrcture are where I work through architecture and API design patterns deliberately — Repository Pattern with a Service layer, one concept at a time, before I fold them into larger projects.
+- **Master of Applied Information Technology** — Wintec Te Pūkenga, 2025–2026
+- **Bachelor of Information Technology** — Lincoln University College, 2019–2023
+- **Diploma in Electronics Engineering** — Acme Engineering College, 2012–2016
 
-Experience
-New World, Te Rapa — Supermarket Assistant (Jul 2025–present)
-Dogma Group — Associate Software Developer .NET, Kathmandu (May 2024–Feb 2025) — ASP.NET MVC, C#, MS SQL, Azure; design-pattern-based architecture; mentored interns on coding standards
-InfoDevelopers Pvt. Ltd. — Junior Software Developer, Lalitpur (Aug 2022–May 2024) — see Production Work above
-Texas Imagionology — .NET Developer, Kathmandu (Apr 2021–Jan 2022)
-Currently
+## Professional development
 
-Applying for .NET developer roles across New Zealand. Feel free to reach out.
+Microsoft Learn — online, self-paced learning:
 
-📫 me.ishworkhatiwada@gmail.com 🔗 LinkedIn
+- Microsoft 365 administration
+- Microsoft Azure fundamentals
+- Microsoft Entra identity and access
+- Dynamics 365 fundamentals
+
+---
+
+**Full NZ work rights · Full NZ driver licence · Open to relocation**
+
+For more information about my experience and skills, visit my [professional portfolio](https://ishwor12.github.io/ishwor-khatiwada/).
